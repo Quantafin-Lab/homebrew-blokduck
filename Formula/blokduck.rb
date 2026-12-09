@@ -18,15 +18,15 @@
 class Blokduck < Formula
   desc "On-device redaction of sensitive documents (PII/PHI) with a local web UI"
   homepage "https://github.com/Quantafin-Lab/blokduck"
-  version "0.14.10"
+  version "0.15.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Quantafin-Lab/blokduck/releases/download/v0.14.10/bd_obfuscate-aarch64-apple-darwin-v0.14.10.tar.gz"
-      sha256 "bb0fec7ff7beed0db93ecb3129da68a3872c7d6a0848b4cd1c8d4edfae843b2b"
+      url "https://github.com/Quantafin-Lab/blokduck/releases/download/v0.15.0/bd_obfuscate-aarch64-apple-darwin-v0.15.0.tar.gz"
+      sha256 "ab03958d2fb84ce51b7c075de139794fea86b70e13949f5cde4e1dad35b10c50"
     else
-      url "https://github.com/Quantafin-Lab/blokduck/releases/download/v0.14.10/bd_obfuscate-x86_64-apple-darwin-v0.14.10.tar.gz"
-      sha256 "c30a7b74e25b09dc9e43114418407408e9c50379025aff46a8b3b04beb663940"
+      url "https://github.com/Quantafin-Lab/blokduck/releases/download/v0.15.0/bd_obfuscate-x86_64-apple-darwin-v0.15.0.tar.gz"
+      sha256 "becdaf4c6c3820b9a1e20b8f2a221c9e08f01b74aca5cf5c49fc3df779c36ed2"
     end
   end
 
