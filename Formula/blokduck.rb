@@ -23,10 +23,10 @@ class Blokduck < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Quantafin-Lab/blokduck/releases/download/v0.14.10/bd_obfuscate-aarch64-apple-darwin-v0.14.10.tar.gz"
-      sha256 "cf087ea5d2594629b500c3773e37678f0529e4285b751842e3a4d5c263c5eff9"
+      sha256 "bb0fec7ff7beed0db93ecb3129da68a3872c7d6a0848b4cd1c8d4edfae843b2b"
     else
       url "https://github.com/Quantafin-Lab/blokduck/releases/download/v0.14.10/bd_obfuscate-x86_64-apple-darwin-v0.14.10.tar.gz"
-      sha256 "62bdaf220f854642f7a70c98901d94ab4193f2e859dbee01fd708b34fc33d5c0"
+      sha256 "c30a7b74e25b09dc9e43114418407408e9c50379025aff46a8b3b04beb663940"
     end
   end
 
